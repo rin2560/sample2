@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+dist/
+build/
+*.egg-info/
+
+# Rye / venv / caches
+.venv/
+.rye/
+.ruff_cache/
+.pytype/
+.mypy_cache/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Data / Artifacts
+data/
+*.pt
+*.pth
+*.h5
+*.csv
+*.parquet
